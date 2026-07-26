@@ -66,5 +66,5 @@ def test_get_nth_fibonacci_ten():
     # Act
     result = get_nth_fibonacci(n)
 
-    # Assert
+    # Asserts
     assert result == 55
